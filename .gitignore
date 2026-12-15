@@ -1,0 +1,17 @@
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+supabase/.temp/
+
+# Dependências e ferramentas
+node_modules/
+.vercel/
+.DS_Store
+Thumbs.db
+
+# Ficheiros temporários e cópias locais
+*.log
+*.tmp
+*.bak
+*.old
