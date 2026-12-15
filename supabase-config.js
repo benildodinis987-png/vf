@@ -1,7 +1,7 @@
-/* Preencher com os dados de Project Settings > API no Supabase.
-   A anon/publishable key pode estar no frontend quando RLS está corretamente configurado.
-   NUNCA colocar service_role key neste ficheiro. */
+/* Configuração pública do Supabase.
+   A publishable key só é segura no frontend com RLS ativo e políticas corretas.
+   NUNCA colocar service_role/secret key neste ficheiro. */
 window.VIDAFONTE_CONFIG = {
-  url: 'https://COLOQUE-SEU-PROJETO.supabase.co',
-  anonKey: 'COLOQUE_SUA_ANON_PUBLIC_KEY'
+  url: 'https://rvzdepdhzkmlewkzbevq.supabase.co',
+  anonKey: 'sb_publishable_yChVEVXmQr0VvAXY2PBgDg_TiUSnJjD'
 };
